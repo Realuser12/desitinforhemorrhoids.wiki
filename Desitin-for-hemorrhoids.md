@@ -1,3 +1,4 @@
+![](https://desitinforhemorrhoids.files.wordpress.com/2017/08/desitin-for-hemorrhoids.jpg)
 
 If you are on the fence as to whether or not to use desitin for hemorrhoids, I can tell you from experience that you are better off using other natural treatment, that are more powerful.
 Truth is desitin for hemorrhoids, and any other topical treatment as a matter of fact, can’t treat your hemorrhoids for good.
