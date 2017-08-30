@@ -40,4 +40,4 @@ This condition obliges you to strain in the toilet, thus applying too much press
 
 Moving after a heavy meal is the best thing you can do to help your digestive system work perfectly. All it takes is a short walk of 15 to 20 minutes for you to get things going down there.
 
-As you can see, these few steps are more than enough to help you ease your current health problem, without using desitin for hemorrhoids. You only need to stick to them daily, to see good results.
+As you can see, these few steps are more than enough to help you ease your current health problem, [without using desitin for hemorrhoids](https://desitinforhemorrhoids.yolasite.com). You only need to stick to them daily, to see good results.
